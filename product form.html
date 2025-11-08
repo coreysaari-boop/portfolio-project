@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="product form.css">
+</head>
+
+<body>
+  <div class="back-button-container">
+    <a href="javascript:window.history.back();" class="button">Go Back</a>
+  </div>
+  <h2>Product Order Page</h2>
+  
+  <form id="product-info" method="post" action="products.php">
+    
+  <!-- Product Order Details -->
+  <div class="form-group">
+    <label>Product Type:</label>
+	<select id="product" name="product" required>
+	  <option value=""></option>
+	  <input type="hidden" name="product_name" id="product-name-hidden">
+	</select>
+  </div>
+  <br>
+  
+  <label>Quantity: <input type="text" name="quantity" min="1" required></label><br>
+  <label>Sale Price: <input type="text" name="price"></label><br>
+  <label>Subtotal: <input type="text" name="subtotal"></label><br>
+  <label>Total: <input type="text" name="total"></label><br>
+  <label>Order Date: <input type="datetime-local" name="order_date"></label><br>
+  <label>Payment Method:</label>
+    <select name="payment_method" required>
+	  <option value="">Select</option>
+	  <option value="Credit">Credit</option>
+	  <option value="Debit">Debit</option>
+	  <option value="Paypal">Paypal</option>
+	  <option value="Venmo">Venmo</option>
+	  <option value="Google Pay">Google Pay</option>
+	</select>
+	
+  <!-- Place Order -->
+  <button type="submit">Submit</button>
+  <button type="reset" id="resetBtn">Reset</button>
+  <button id="generateBtn">Generate Sample Orders</button>
+  
+  </form>
+  <script src="product form.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+/* Base styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header banner */
+header {
+  background-color: #005f73;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Back button */
+.back-button-container {
+  padding: 15px;
+  text-align: left;
+}
+
+.back-button-container .button {
+  text-decoration: none;
+  background-color: #005f73;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.back-button-container .button:hover {
+  background-color: #0a9396;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+section p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Skills list */
+#relevant-skills ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+#relevant-skills > ul > li {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+#relevant-skills ul ul {
+  margin-top: 5px;
+  margin-left: 20px;
+}
+
+#relevant-skills ul ul li {
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+
+/* Empty interests section placeholder */
+#interests {
+  min-height: 50px;
+}

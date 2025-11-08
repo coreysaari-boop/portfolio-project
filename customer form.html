@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Sets character encoding and responsive layout -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Links to external CSS for styling -->
+  <link rel="stylesheet" href="customer form.css">
+  <title>Customer Form</title>
+</head>
+<body>
+
+  <!-- Simple back button using browser history -->
+  <div class="back-button-container">
+    <a href="javascript:window.history.back();" class="button">Go Back</a>
+  </div>
+  
+  <!-- Page heading -->
+  <h2 id="page-title">Customer Details</h2>
+
+  <!-- Main form: sends data to customer.php using POST -->
+  <form id="customer-info" method="post" action="customer.php">
+  
+    <!-- First Name input: allows letters, accented characters, apostrophes, hyphens, and spaces -->
+    <!-- The pattern uses a character class with + to allow multiple characters -->
+    <label>First Name: 
+	  <input type="text" name="first_name" 
+	         pattern ="[A-Za-zÀ-ÿ'\- ]+" 
+			 title="letters, apostrophes, hyphens only" 
+			 required>
+	</label><br>
+		
+	<!-- Last Name input: allows letters, accented characters, apostrophes, hyphens, and spaces -->
+	<!-- The pattern uses a character class with + to allow multiple characters -->
+    <label>Last Name: 
+	  <input type="text" name="last_name" 
+	         pattern="[A-Za-zÀ-ÿ'\- ]+" 
+			 title="letters, apostrophes, hyphens only" 
+			 required>
+	</label><br>
+
+    <!-- Country dropdown: populated dynamically via Javascript -->
+    <div class="form-group">
+      <label>Country:</label>
+      <select id="country" name="country" required>
+	    <option value="">-- Select Country --</option>
+	  </select>
+    </div>
+    <br>
+
+    <!-- Address and City fields: basic required text inputs -->
+    <label>Address: 
+	  <input type="text" name="address" required>
+	</label><br>
+	
+    <label>City: 
+	  <input type="text" name="city" required>
+	</label><br>
+	
+	<!-- State dropdown: dynamically populated based on selected country -->
+	<!-- Hidden input stores the selected state value for submission -->
+	<!-- Important: <input> must be outside <select> for valid HTML -->
+    <div class="form-group">
+      <label>State/Region/Province:</label>
+      <select id="state" name="state" required autocomplete="off">
+        <option value=""></option>
+	  </select>
+	  <input type="hidden" name="state-hidden" id="state-hidden">
+    </div>
+    <br>
+	
+	<!-- ZIP Code input: required -->
+    <label>ZIP Code: 
+	  <input type="text" name="zip_code" 
+	         pattern="^[A-Za-z0-9][A-Za-z0-9\s\-]{0-9}$"
+			 title="letters, numbers, spaces, and hyphens up to 10 characters"
+	         required>
+	</label><br>
+
+    <!-- Phone number input: required -->
+    <label>Phone: 
+	  <input type="text" name="phone" required>
+	</label><br>
+	
+    <!-- Phone type dropdown: forces user to choose Home or Work -->
+    <label>Phone Type:
+      <select name="phone_type" required>
+        <option value="">Select</option>
+        <option value="home">Home</option>
+        <option value="work">Work</option>
+      </select>
+    </label><br>
+
+    <!-- Submit and Reset buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset" id="resetBtn">Reset</button>
+  </form>
+  
+  <!-- External JavaScript for handling country/state logic -->
+  <script src="customer form.js"></script>
+</body>
+</html>

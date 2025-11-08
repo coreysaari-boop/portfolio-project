@@ -1,0 +1,98 @@
+/* customer form.css */
+/* I guess two spaces of indentation in between { and } is standard for style elements */
+
+* {
+  box-sizing: border-box;
+}
+
+h2 {
+  text-align: center;
+  color: #50C878;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* Form container styling */
+#customer-info {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 10px solid #FFCA37;
+  border-radius: 6px;
+}
+
+/* Group each label/input pair vertically */
+#customer-info label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+/* Input and select styling */
+#customer-info input[type="text"],
+#customer-info select {
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 6px;
+  max-width: 300px;
+}
+
+/* Form group for dropdowns */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+/* Submit button styling */
+#customer-info button[type="submit"] {
+  padding: 10px 20px;
+  background-color: #005f73;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#customer-info button[type="submit"]:hover {
+  background-color: #0a9396;
+}
+
+/* Reset button styling */
+#customer-info button[type="reset"] {
+  padding: 10px 20px;
+  background-color: #005f73;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#customer-info button[type="submit"]:hover {
+  background-color: #0a9396;
+}
+
+/* Back button container */
+.back-button-container {
+  text-align: left;
+  margin: 20px 0;
+}
+
+/* Unified button style */
+.button {
+  text-decoration: none;
+  background-color: #005f73;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #0a9396;
+}

@@ -1,0 +1,130 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header banner */
+.banner {
+  background-color: #005f73;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #e0e0e0;
+  padding: 15px;
+}
+
+.navBar {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navBar li a {
+  text-decoration: none;
+  color: #005f73;
+  background-color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  transition: background-color 0.3s;
+}
+
+.navBar li a:hover {
+  background-color: #dbe9f4;
+}
+
+/* Main content sections */
+main {
+  padding: 20px;
+}
+
+.intro p {
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+/* Form containers */
+.form-container,
+#careerForm {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 6px;
+  max-width: 600px;
+}
+
+fieldset {
+  border: none;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Input groups */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.input-group .prefix {
+  margin-right: 5px;
+}
+
+/* Form actions */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #005f73;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0a9396;
+}
+
+/* Output areas */
+.output {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #eef6f9;
+  border-left: 4px solid #005f73;
+}
+
+/* Career card */
+.career-card {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f0f0f0;
+  border-left: 4px solid #94d2bd;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #e0e0e0;
+  margin-top: 40px;
+}

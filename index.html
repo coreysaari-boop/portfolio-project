@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page setup -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index.html</title>
+  <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+
+  <!-- Page header with banner title -->
+  <header>
+    <div class="banner">
+      <h1>Portfolio Sample</h1>
+    </div>
+  </header>
+  
+  <!-- Navigation bar with useful links -->
+  <nav>
+    <h2>Visited/Useful Websites and Other Work</h2>
+    <ul class="navBar">
+      <li><a href="https://www.reddit.com/">Reddit</a></li>
+      <li><a href="https://www.youtube.com/">YouTube</a></li>
+      <li><a href="https://www.w3schools.com/">W3Schools</a></li>
+      <li><a href="https://webdevworkshop.io/">Web Dev Workshop</a></li>
+      <li><a href="data-viz.html">Power BI Dashboard</a></li>
+	  <li><a href="customer form.html">Customer Form</a></li>
+	  <li><a href="product form.html">Product Form</a></li>
+	  <li><a href="my-background.html">Personal History</a></li>
+    </ul>
+  </nav>
+  
+  <main>
+    <!-- Intro section that describes why the project was made -->  
+    <section class="intro">
+	  <p>
+	    This collection of pages is a portfolio made by me in an attempt to showcase
+        some of my technical skills. I got a good grasp on the HTML fundamentals and used CSS suggestions to
+        improve the page appearance. I've read that the career of Web Developer
+        is one possibility for someone with a degree in Management Information
+        Systems. I have some years experience in using information systems to help influence
+		business goals, but would say that I'm looking for a career change. The problem is where
+		to start...
+	  </p>
+    </section>
+	
+	<!-- Interactive section with forms for salary and career info -->
+    <section class="interactive">
+      <h2>Interactive Elements</h2>
+
+      <!-- Form to calculate salary and hourly rate growth -->
+      <form id="wageForm" class="form-container">
+        <fieldset>
+          <legend>Annual Salary</legend>
+		  <!-- Input for starting annual salary -->
+          <label for="startingSalary">Starting:</label>
+		  <div class="input-group">
+		    <span class="prefix">$</span>
+            <input type="text" id="startingSalary" name="startingSalary" size="8">
+		  </div>
+
+		  <!-- Input for current annual salary -->
+          <label for="currentSalary">Current:</label>
+		  <div class="input-group">
+		    <span class="prefix">$</span>
+            <input type="text" id="currentSalary" name="currentSalary" size="8">
+		  </div>
+
+		  <!-- Output area for salary growth result -->
+          <div id="outputDivYearly" class="output"></div>
+        </fieldset>
+
+        <fieldset>
+		  <legend>Hourly Rate</legend>
+		  <!-- Input for starting hourly rate -->
+		  <label for="startingRate">Starting:</label>
+		  <div class="input-group">
+		    <span class="prefix">$</span>
+		    <input type="text" id="startingRate" name="startingRate" size="6">
+		  </div>
+		  
+		  <!-- Input for current hourly rate -->
+		  <label for="currentRate">Current:</label>
+		  <div class="input-group">
+		    <span class="prefix">$</span>
+		    <input type="text" id="currentRate" name="currentRate" size="6">
+		  </div>
+		  
+		  <!-- Output area for hourly rate growth result -->
+		  <div id="outputDivHourly" class="output"></div>
+        </fieldset>
+		
+		<!-- Submit and reset buttons for the wage form -->
+		<div class="form-actions">
+		  <button type="submit" id="submitBtn">Submit</button>
+		  <button type="reset" id="resetBtn">Reset</button>
+	    </div>
+		
+      </form>
+
+	   <!-- Form to select a career and display related info -->
+       <form id="careerForm">
+         <fieldset>
+		  <legend>Select a Career</legend>
+		  <p>This section provides a snapshot of average salary and growth potential for each career.</p>
+		  
+		  <!-- Radio buttons for career selection -->
+		  <div id="careerOptions" class="radio-group">
+		    <label><input type="radio" name="career" value="">Clear Selection</label>
+            <label><input type="radio" name="career" value="Web Developer">Web Developer</label>
+            <label><input type="radio" name="career" value="business intelligence analyst">Business Intelligence Analyst</label>
+            <label><input type="radio" name="career" value="data analyst">Data Analyst</label>
+            <label><input type="radio" name="career" value="data scientist">Data Scientist</label>
+            <label><input type="radio" name="career" value="database administrator">Database Administrator</label>
+            <label><input type="radio" name="career" value="network engineer">Network Engineer</label>
+            <label><input type="radio" name="career" value="software engineer">Software Engineer</label>
+            <label><input type="radio" name="career" value="web content specialist">Web Content Specialist</label>
+            <label><input type="radio" name="career" value="IT analyst">IT Analyst</label>
+            <label><input type="radio" name="career" value="IT technician">IT Technician</label>
+            <label><input type="radio" name="career" value="cybersecurity specialist">Cybersecurity Specialist</label>
+		  </div>
+		  
+		  <!-- Button to submit selected career -->
+		  <button type="button" id="careerSubmitBtn">Submit</button>
+        </fieldset>				
+      </form>
+	  
+	   <!-- Output area for selected career message -->
+	  <div id="careerMessage" class="career-card" class="output"></div>   
+    </section>
+	
+	<!-- Footer with author and date -->
+    <footer>
+      <p>Website Creator: Corey Saari, September 2025</p>
+    </footer>
+  </main>
+
+  <!-- Link to external JavaScript file -->
+  <script src="index.js" defer></script>
+</body>
+</html>
